@@ -1,2 +1,3 @@
 # DBMS
-ERD diagram
+Hospital Management System
+ERD/UML Documentation
